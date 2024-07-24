@@ -1,4 +1,5 @@
-Some other games that won't be included in this bucket
+Some other tools that won't be included in this bucket
 
 ***
-[honkai starrail](https://github.com/LmeSzinc/StarRailCopilot/)
+#### honkai starrail
+[StarRailCopilot](https://github.com/LmeSzinc/StarRailCopilot/)
